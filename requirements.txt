@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+seaborn
+python-dotenv
+snowflake-connector-python[pandas]
+statsmodels
+scikit-learn
+streamlit
+google-genai
+sqlglot
