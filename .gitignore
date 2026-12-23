@@ -6,3 +6,8 @@ data/processed/
 __pycache__/
 .ipynb_checkpoints/
 *.pbix
+
+etl/test_*.py
+etl/make_keys.py
+etl/fingerprint.py
+etl/list_models.py
